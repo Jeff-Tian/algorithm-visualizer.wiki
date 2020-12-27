@@ -1,2 +1,3 @@
 - https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.81.4775&rep=rep1&type=pdf
 - https://www.researchgate.net/publication/228574490_Effortless_creation_of_algorithm_visualization
+- https://www.dcs.warwick.ac.uk/pvw04/p11.pdf
